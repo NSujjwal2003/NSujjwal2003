@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I'm Ujjwal Narayan Singh<br>I'm a Full-Stack Developer focused on the MERN Stack, with growing experience in DevOps, and scalable backend systems.<br><br>🌱 Learning: DevOps, TypeScript<br>🛠 Skills: React, Node.js, Express, MongoDB<br>💼 Open to: Full-time roles & internships in Web Development or Software Engineering<br>📫 Contact me through my gmail- uns.singh03@gmail.com<br>
+👋 Hi, I'm Ujjwal Narayan Singh<br>I'm a Full-Stack Developer focused on the MERN Stack, with growing experience in DevOps, and scalable backend systems.<br><br>🌱 Learning: DevOps, TypeScript<br>🛠 Skills: React, Node.js, Express, MongoDB, MySQL, AWS, Linux<br>💼 Open to: Full-time roles & internships in Web Development or Software Engineering<br>📫 Contact me through my gmail- uns.singh03@gmail.com<br>🌐 My Portfolio: https://portfolio-tau-gray-90.vercel.app<br>
 
 
 ## 🌐 Socials:
